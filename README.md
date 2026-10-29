@@ -23,13 +23,11 @@ An end-to-end data engineering and analytics pipeline designed to ingest, clean,
 *Analyzes the volume of tickets sold relative to the event date, isolating the peak purchase window to inform pricing shifts.*
 
 ![Demand Curve](demand_curve.png)
-*(Make sure to upload the `demand_curve.png` file to your GitHub repository so this image renders!)*
 
 ### 2. Sell-Through Distributions Across Regional Markets
 *A heatmap identifying underutilized capacity and booking phases across 14 distinct regional markets.*
 
 ![Market Heatmap](market_heatmap.png)
-*(Make sure to upload the `market_heatmap.png` file to your GitHub repository so this image renders!)*
 
 ---
 
